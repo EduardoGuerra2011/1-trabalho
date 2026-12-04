@@ -11,7 +11,6 @@ int main()  {
 
     do  {
 
-
         cout << "Diz um numero:";
         cin >> numero;
 
