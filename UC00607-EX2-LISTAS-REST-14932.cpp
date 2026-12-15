@@ -36,17 +36,15 @@ void Mostrarmenu() {
             case 2:
                 //Retirar o pedido da lista
                 pedidos.pop_front();
-                cout << opcaoPedido << " foi retirado da lista de pedidos" << endl;
-                system("clear");
+                cout << opcaoPedido << " foi retirado da lista de pedidos\n\n";
                 break;
 
             case 3:
                 //Ver os pedidos
                 cout << "Lista de pedidos" << endl;
                 for(int i: pedidos) {
-                    cout << i;
+                    cout << i  << "\n\n";
                 }
-                system("clear");
                 break;
         }
 
