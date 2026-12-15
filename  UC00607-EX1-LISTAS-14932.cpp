@@ -14,21 +14,20 @@ int lista(int n1,int n2)    {
     }
 
     for(int n:numeros)  {
-
         if(n1 % 2 == 0)    {
 
             if(n % 2 == 0)  {
 
                 soma = soma + n;
             }
-        }
+        }   
         else    {
 
             if(n % 2 != 0)  {
 
                 soma = soma + n;
             }
-        } 
+        }
     }
 
     return soma;

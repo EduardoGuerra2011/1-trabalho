@@ -2,13 +2,11 @@
 #include <list>
 using namespace std;
 
-
 int main() {
     
     list<int> numeros;
     int numero;
     int multiplicacao = 1;
-
 
     cout << "Diz-me um numero e vou fazer a multiplicação de todos os numeros apartir de 0 ate ao seu número :";
     cin >> numero;
