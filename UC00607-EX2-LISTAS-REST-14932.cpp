@@ -48,12 +48,13 @@ void Mostrarmenu() {
                 }
                 system("clear");
                 break;
+        }
 
-            case 4:
-                //Sair do programa
-                cout << "A sair do programa" << endl;
-                system("clear");
-                break;
+        if(opcaoMenu == 4)  {
+
+            //Sair do programa
+            cout << "A sair do programa" << endl;
+            break;
         }
     }  while (i != 0);
 }
