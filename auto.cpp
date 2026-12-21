@@ -13,7 +13,5 @@ int main()  {
     cout << "Char:" << z << endl;
     cout << "Float:" << a << endl;
 
-
-
     return 0;
 }
