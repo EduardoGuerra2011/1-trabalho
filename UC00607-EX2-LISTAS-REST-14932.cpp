@@ -3,7 +3,7 @@
 using namespace std;
 
 list<int>pedidos;
-int opcaoMenu,menu,opcaoPedido,i = 1;
+int opcaoMenu,menu,opcaoPedido;
  
     void Mostrarmenu() {
 
@@ -53,7 +53,7 @@ int opcaoMenu,menu,opcaoPedido,i = 1;
                 cout << "A sair do programa" << endl;
                 break;
             }
-        }  while (i != 0);
+        }  while (opcaoMenu != 4);
     }
 
     int main()  {
